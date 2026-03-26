@@ -1,0 +1,44 @@
+body{
+    margin : 0;
+}
+
+*{
+    color : #30362F;
+}
+
+nav {
+    background-color: #fffbdb;
+    display: flex;
+    justify-content: space-evenly;
+    margin : 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h1{
+    font-family :Arial, Helvetica, sans-serif;
+}
+
+.header{
+    margin-left : 50px;
+    margin-top: 25px;
+}
+
+.body{
+    float: right;
+    width : 40%;
+    margin-right : 60px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+.center{
+    height : 100%;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    align-content : center;
+}
+
+a{
+    text-decoration: none;
+    color: #30362F;
+}
